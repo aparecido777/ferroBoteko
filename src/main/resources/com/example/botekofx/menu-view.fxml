@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.SeparatorMenuItem?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane prefHeight="668.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.botekofx.MenuController">
+   <top>
+      <HBox alignment="CENTER_LEFT" prefHeight="45.0" prefWidth="866.0" style="-fx-background-color: darkgray;" BorderPane.alignment="CENTER">
+         <children>
+            <MenuBar style="-fx-background-color: white;">
+              <menus>
+                <Menu mnemonicParsing="false" text="CADASTRO">
+                  <items>
+                    <MenuItem mnemonicParsing="false" onAction="#onProduto" text="PRODUTO..." />
+                        <MenuItem mnemonicParsing="false" onAction="#onCategoria" text="CATEGORIA..." />
+                        <MenuItem mnemonicParsing="false" onAction="#onTipoPagamento" text="TIPO DE PAGAMENTO..." />
+                        <SeparatorMenuItem mnemonicParsing="false" />
+                        <MenuItem mnemonicParsing="false" onAction="#onFechar" text="FECHAR" />
+                  </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="COMANDA">
+                  <items>
+                    <MenuItem mnemonicParsing="false" onAction="#onNovaComanda" text="NOVA COMANDA..." />
+                        <MenuItem mnemonicParsing="false" onAction="#onAbrirComanda" text="ABRIR COMANDA..." />
+                  </items>
+                </Menu>
+                <Menu mnemonicParsing="false" text="AJUDA">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="About" />
+                  </items>
+                </Menu>
+              </menus>
+               <effect>
+                  <DropShadow height="35.66" radius="14.397499999999999" width="23.93" />
+               </effect>
+               <HBox.margin>
+                  <Insets left="16.0" />
+               </HBox.margin>
+            </MenuBar>
+         </children>
+      </HBox>
+   </top>
+   <center>
+      <ListView fx:id="lvComandas" maxHeight="200.0" onMouseClicked="#onAbrirComanda" orientation="HORIZONTAL" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: salmon;" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets bottom="32.0" left="32.0" right="32.0" top="32.0" />
+         </BorderPane.margin>
+         <effect>
+            <DropShadow />
+         </effect>
+      </ListView>
+   </center>
+</BorderPane>
